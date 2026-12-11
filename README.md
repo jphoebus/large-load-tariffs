@@ -1,6 +1,6 @@
 # Who Pays for Data Center Power: Large-Load Tariffs in Five States
 
-How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 9, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 11, 2026.
 
 **Interactive version:** [jphoebus.github.io/large-load-tariffs](https://jphoebus.github.io/large-load-tariffs/)
 
@@ -25,6 +25,7 @@ When a data center connects to the grid, utilities often build new transmission,
 - December 11, 2026: Comments due on the PUC’s emergency curtailment clarification order (Docket M-2026-3064961); reply comments due December 21.
 - January 2027: Pennsylvania’s new legislative session begins; 2025–26 data center bills would need to be reintroduced.
 - January 1, 2027: Virginia's GS-5 rate class takes effect, with a separate transmission cost tariff still in development.
+- January 7, 2027: PUCO stakeholder meeting on data center curtailment (Case No. 26-1227-EL-COI). Source: [PUCO release](https://content.govdelivery.com/accounts/OHPUC/bulletins/434e01c).
 - January 28, 2027: PUC final vote targeted on emergency curtailment rules for large loads (as reported).
 - March 1-28, 2027: PJM's proposed bid window for its reliability backstop procurement. Under PJM's Oct. 29, 2026 amended filing, costs would be assigned to each zone based on its share of firm large-load growth reported by electric distribution companies; how those charges reach retail customers is a state question. Details on the [screening page](https://jphoebus.github.io/large-load-screening/). Source: [PJM Inside Lines](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/).
 - March 3, 2027: Deadline for FERC to revise its 1994 transmission pricing policy statement and issue a proposed rule under Section 2107(a)(3) of the Bipartisan American Affordability and Jobs Act, 90 days after enactment (as reported). The introduced text had allowed 270 days for the policy statement and another 270 days for the proposed rule.
