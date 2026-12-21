@@ -1,6 +1,6 @@
 # Who Pays for Data Center Power: Large-Load Tariffs in Five States
 
-How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 18, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 21, 2026.
 
 **Interactive version:** [jphoebus.github.io/large-load-tariffs](https://jphoebus.github.io/large-load-tariffs/)
 
@@ -24,6 +24,7 @@ When a data center connects to the grid, utilities often build new transmission,
 - December 11, 2026: Comments due on the PUC’s emergency curtailment clarification order (Docket M-2026-3064961); reply comments due December 21.
 - January 2027: Pennsylvania’s new legislative session begins; 2025–26 data center bills would need to be reintroduced.
 - January 1, 2027: Virginia's GS-5 rate class takes effect, with a separate transmission cost tariff still in development.
+- January 6, 12 and 13, 2027: PUC public hearings on the Consumer Advocate's complaint against PPL's large-load rates (Docket C-2026-3065756).
 - January 7, 2027: PUCO stakeholder meeting on data center curtailment (Case No. 26-1227-EL-COI). Source: [PUCO release](https://content.govdelivery.com/accounts/OHPUC/bulletins/434e01c).
 - January 15, 2027: Comments due at FERC on PJM's Fast Energization filing (ER27-531-000) and the transmission owners' cost filing (ER27-520-000) (as reported).
 - January 28, 2027: PUC final action targeted on emergency curtailment rules for large loads (as reported).
@@ -33,6 +34,7 @@ When a data center connects to the grid, utilities often build new transmission,
 - Pending: FERC’s action on PJM’s Nov. 16, 2026 Fast Energization filing (Docket ER27-531-000), which PJM says would give states access to the costs of transmission upgrades driven by data centers; PJM asked FERC for an order within 120 days. PJM’s transmission owners separately filed tariffs (Docket ER27-520-000) on rates, cost allocation, cost recovery and financial protections for transmission service to large and co-located loads (as reported). Their proposed cost recovery agreement would require a large load customer to commit to at least 80% and no more than 100% of the charges for the firm transmission service it requests, for at least 10 years (as reported). Sources: [PJM Inside Lines](https://insidelines.pjm.com/pjm-proposal-would-cut-interconnection-process-time-in-half/); [Utility Dive](https://www.utilitydive.com/news/pjm-rto-large-load-interconnection-ferc-show-cause/874872/); [PJM, November 16 Large Load and Co-Located Load Filings chart (Nov. 23, 2026)](https://www.pjm.com/-/media/DotCom/committees-groups/workshops/cllsco/2026/20261123/20261123-item-02---november-16-large-load-and-co-located-load-filings-chart.pdf); [POWER, “Five Grid Operators Respond to FERC With Distinct Plans for Large-Load Integration” (Nov. 19, 2026)](https://www.powermag.com/five-grid-operators-respond-to-ferc-with-distinct-plans-for-large-load-integration/); [AI Data Center Insights, “The Ledger, sortable: November 19”](https://aidatacenterinsights.substack.com/p/the-ledger-sortable-november-19).
 - Pending: PA PUC technical conference on large computational load cost allocation, postponed Oct. 28, 2026; new date to be set.
 - Pending: Gov. DeWine's action on HB 176, which carries the revised HB 646 data center language and passed both chambers Dec. 16–17, 2026 (as reported); the Ohio Supreme Court appeal of AEP Ohio's tariff is also pending. Source: [Statehouse News Bureau](https://www.statenews.org/government-politics/2026-12-17/ohio-bill-that-regulates-data-centers-locks-in-tax-breaks-off-to-dewine).
+- Pending: Pennsylvania Bulletin publication of the PUC's proposed interconnection rules (L-2025-3059032), which opens a 90-day comment period.
 
 The question I expect to shape the next round: whether large-load terms stay with regulators, set utility by utility, or move into statute, trading flexibility for uniformity.
 
