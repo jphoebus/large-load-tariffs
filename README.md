@@ -1,6 +1,6 @@
 # Who Pays for Data Center Power: Large-Load Tariffs in Five States
 
-How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 21, 2026.
+How Pennsylvania, Virginia, Ohio, Maryland, and Georgia set the terms that data centers and other large electricity customers must accept: size thresholds, minimum bills, contract terms, exit fees, and collateral. Current as of December 24, 2026.
 
 **Interactive version:** [jphoebus.github.io/large-load-tariffs](https://jphoebus.github.io/large-load-tariffs/)
 
@@ -19,13 +19,12 @@ When a data center connects to the grid, utilities often build new transmission,
 
 ## What to watch
 
-- November 5, 2026: public testimony begins on NextEra's proposed acquisition of Dominion Energy, followed by the SCC's evidentiary hearing November 17 and a decision due by January 11, 2027. On October 19, SCC staff recommended denial unless the companies accept binding conditions, and supported a residential bill credit that data centers would not receive. The same day, Gov. Spanberger's testimony asked for a six-year residential base-rate freeze, $29 monthly bill credits for four years, and stronger protections against data center costs being passed to households, including a separate company to build clean energy for large data centers.
-- December 8-11, 2026: Maryland PSC hearings on the BGE, Delmarva Power, and Pepco large-load tariff.
-- December 11, 2026: Comments due on the PUC’s emergency curtailment clarification order (Docket M-2026-3064961); reply comments due December 21.
 - January 2027: Pennsylvania’s new legislative session begins; 2025–26 data center bills would need to be reintroduced.
 - January 1, 2027: Virginia's GS-5 rate class takes effect, with a separate transmission cost tariff still in development.
 - January 6, 12 and 13, 2027: PUC public hearings on the Consumer Advocate's complaint against PPL's large-load rates (Docket C-2026-3065756).
 - January 7, 2027: PUCO stakeholder meeting on data center curtailment (Case No. 26-1227-EL-COI). Source: [PUCO release](https://content.govdelivery.com/accounts/OHPUC/bulletins/434e01c).
+- January 8, 2027: Post-hearing comments due at the Maryland PSC on the utilities' proposed large-load tariffs (PC 72).
+- January 11, 2027: SCC decision due on NextEra's proposed acquisition of Dominion Energy. On October 19, SCC staff recommended denial unless the companies accept binding conditions, and supported a residential bill credit that data centers would not receive. The same day, Gov. Spanberger's testimony asked for a six-year residential base-rate freeze, $29 monthly bill credits for four years, and stronger protections against data center costs being passed to households, including a separate company to build clean energy for large data centers.
 - January 15, 2027: Comments due at FERC on PJM's Fast Energization filing (ER27-531-000) and the transmission owners' cost filing (ER27-520-000) (as reported).
 - January 28, 2027: PUC final action targeted on emergency curtailment rules for large loads (as reported).
 - March 1-28, 2027: PJM's proposed bid window for its reliability backstop procurement. Under PJM's Oct. 29, 2026 amended filing, costs would be assigned to each zone based on its share of firm large-load growth reported by electric distribution companies; how those charges reach retail customers is a state question. Details on the [screening page](https://jphoebus.github.io/large-load-screening/). Source: [PJM Inside Lines](https://insidelines.pjm.com/pjm-files-amended-reliability-backstop-proposal/).
